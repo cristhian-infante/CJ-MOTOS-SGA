@@ -302,7 +302,7 @@ Las funciones de recepción y LPN usan la cámara del dispositivo, que exige **H
 - El módulo de **Ventas** está en desarrollo.
 - Hay código heredado que se puede limpiar: `componentsOLD/`, `useRecepcion.old.ts` y seeders `* copy.php`.
 - `app/Models/Compras/redme.txt` lista modelos pendientes (`MarcaProveedor`, `CategoriaProveedor`, `ProveedorSucursal`).
-- `cloudflared.exe` está versionado en el repositorio. Conviene quitarlo y añadirlo a `.gitignore`.
+- `cloudflared.exe` no se versiona (está en `.gitignore`). Para usar el túnel, descárgalo desde la [página oficial de Cloudflare](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/downloads/) y colócalo en la raíz del proyecto.
 
 ---
 
